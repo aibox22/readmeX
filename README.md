@@ -2,12 +2,6 @@
 
 用创建、审查、优化三条流水线，把 README 写成能对照仓库核对的正文。对话里的 AI 读取 `skills/readmex` 后写作；扫描、机械检查和渲染由仓库里的脚本完成。
 
-<p align="center">
-  <img src="readme/assets/hero.gif" width="100%" alt="readmex：创建、审查、优化依次出现，放大镜移到文稿上">
-</p>
-
-[静态头图](readme/assets/hero.svg) · [合成头图](readme/assets/hero.png)
-
 三条流水线可以分开用。快速创建只起稿；审查对照仓库核对主张；优化把需要保留的图做成静态 SVG。生图和 GIF 都要明确同意后才会做。
 
 ## 先试一次
@@ -50,21 +44,11 @@ cp -R skills/readmex "$HOME/.cursor/skills/readmex"
 
 ## 完整流程
 
-<p align="center">
-  <img src="readme/assets/workflow.gif" width="100%" alt="完整流程从创建到审查，再进入优化">
-</p>
-
-[静态流程图](readme/assets/workflow.svg)
-
 从左到右是合并执行的顺序：创建把 `README.md` 写到目标仓库，审查核对主张，优化把图换成静态 SVG。已有 README 时跳过创建。单独审查要等你同意后才改正文；完整流程写完记分卡后继续。通过条件见 [记分卡](skills/readmex/references/review-scorecard.md)：五项阻断全部通过，八项至少 14/16。机械脚本只报告事实，不打分。
 
 ## 请求如何落到仓库
 
-<p align="center">
-  <img src="readme/assets/architecture.svg" width="100%" alt="对话进入技能，技能把 README 写进目标仓库">
-</p>
-
-作者在对话里提出请求，`SKILL.md` 选择一条流水线，正文写入目标仓库根目录的 `README.md`。图里的颜色只区分三个部分，正文是仓库里的文件。审查和优化需要时才调用扫描、机械检查和 `render-diagram.mjs`。
+作者在对话里提出请求，`SKILL.md` 选择一条流水线，正文写入目标仓库根目录的 `README.md`。审查和优化需要时才调用扫描、机械检查和 `render-diagram.mjs`。
 
 ```text
 <目标仓库>/
