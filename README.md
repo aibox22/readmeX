@@ -1,122 +1,187 @@
+<a name="top"></a>
+
 <p align="center">
-  <img src="assets/readme/hero.gif" alt="readmex：创建、审阅和美化 README" width="100%">
+  <img src="assets/readme/hero.gif" alt="readmex: create, review, and improve a README" width="100%">
 </p>
 
 <h1 align="center">readmex</h1>
 
-<p align="center">从仓库出发，创建、审阅和美化 README。</p>
+<p align="center">From creation to optimization, readmex gives you everything you need to craft the perfect README!</p>
 
 <p align="center">
-  <strong>简体中文</strong> | <a href="README.en.md">English</a>
+  <a href="README.zh-CN.md">简体中文</a> | <strong>English</strong>
 </p>
 
 <p align="center">
-  <a href="https://github.com/aibox22/readmeX/stargazers"><img src="https://img.shields.io/github/stars/aibox22/readmeX?style=flat&amp;logo=github" alt="GitHub 星标数" height="20"></a>
-  <a href="https://github.com/aibox22/readmeX/forks"><img src="https://img.shields.io/github/forks/aibox22/readmeX?style=flat&amp;logo=github" alt="GitHub 分叉数" height="20"></a>
-  <a href="https://github.com/aibox22/readmeX/issues"><img src="https://img.shields.io/github/issues/aibox22/readmeX?style=flat&amp;logo=github" alt="GitHub 未关闭议题数" height="20"></a>
-  <br>
-  <a href="https://github.com/aibox22/readmeX/pulls"><img src="https://img.shields.io/github/issues-pr/aibox22/readmeX?style=flat&amp;logo=github" alt="GitHub 未关闭拉取请求数" height="20"></a>
+  <a href="https://github.com/aibox22/readmeX/stargazers"><img src="https://img.shields.io/github/stars/aibox22/readmeX?style=flat&amp;logo=github" alt="GitHub stars" height="20"></a>
+  <a href="https://github.com/aibox22/readmeX/forks"><img src="https://img.shields.io/github/forks/aibox22/readmeX?style=flat&amp;logo=github" alt="GitHub forks" height="20"></a>
+  <a href="https://github.com/aibox22/readmeX/issues"><img src="https://img.shields.io/github/issues/aibox22/readmeX?style=flat&amp;logo=github" alt="Open GitHub issues" height="20"></a>
+  <a href="https://github.com/aibox22/readmeX/pulls"><img src="https://img.shields.io/github/issues-pr/aibox22/readmeX?style=flat&amp;logo=github" alt="Open GitHub pull requests" height="20"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat" alt="MIT license" height="20"></a>
+  <a href="#getting-started"><img src="https://img.shields.io/badge/python-3-blue?style=flat" alt="Python 3" height="20"></a>
+  <a href="#getting-started"><img src="https://img.shields.io/badge/Node.js-18%2B-brightgreen?style=flat" alt="Node.js 18+" height="20"></a>
 </p>
 
 <p align="center">
-  <a href="#showcase">项目展示</a> •
-  <a href="#capabilities">功能一览</a> •
-  <a href="#getting-started">快速开始</a> •
-  <a href="#documentation">文档与反馈</a>
+  <a href="#about">📖 About the Project</a> •
+  <a href="#showcase">🖼️ Showcase</a> •
+  <a href="#capabilities">✨ Capabilities</a> •
+  <a href="#getting-started">🚀 Getting Started</a> •
+  <a href="#usage">🛠️ Usage</a> •
+  <a href="#architecture-and-directory-structure">🏗️ Architecture and Directory Structure</a> •
+  <a href="#documentation">💬 Documentation and Feedback</a> •
+  <a href="#contributing">🤝 Contributing</a> •
+  <a href="#star-history">⭐ Star History</a> •
+  <a href="#license">📄 License</a>
 </p>
 
 <a name="about"></a>
 
-## 项目介绍
+## About the Project
 
-readmex 是一个用于创建、审阅和美化 README 的 Agent Skill。它让智能体先读仓库，再写出有据可查的项目说明；审阅已有 README 时，会先给出记分卡，而不是直接覆盖正文。
+readmex is an Agent Skill for writing, reviewing, and improving READMEs. It asks the agent to read your repository before writing. For an existing README, a standalone review gives you a scorecard before changing the text.
 
-**维护中。** 当前 `skill` 分支提供的是 Agent Skill，不是独立的 README 生成 CLI。
+**Maintained.** The `skill` branch ships an Agent Skill, not a standalone README generation CLI.
+
+<p align="right">(<a href="#top">back to top</a>)</p>
 
 <a name="showcase"></a>
 
-## 项目展示
+## Showcase
 
-| README 概览 | 创建 → 审阅 → 优化 |
-| --- | --- |
-| [![readmex 静态预览](assets/readme/hero.png)](assets/readme/hero.png) | [![readmex 工作流动图](assets/readme/workflow.gif)](assets/readme/workflow.gif) |
-| [静态头图](assets/readme/hero.svg) · [合成头图](assets/readme/hero.png) | [静态流程图](assets/readme/workflow.svg) |
+These READMEs were produced with readmex:
+
+| Query&nbsp;mining | dsh-rollback | CEOS | xskill |
+| :---: | :---: | :---: | :---: |
+| [![Query demand-mining README produced with readmex](assets/readme/showcase/query-mining.webp)](assets/readme/showcase/query-mining.webp) | [![dsh-rollback README produced with readmex](assets/readme/showcase/dsh-rollback.webp)](assets/readme/showcase/dsh-rollback.webp) | [![CEOS README produced with readmex](assets/readme/showcase/ceos.webp)](assets/readme/showcase/ceos.webp) | [![Screenshot of the xskill README](assets/readme/showcase/xskill.webp)](assets/readme/showcase/xskill.webp) |
 
 <a name="capabilities"></a>
 
-## 功能一览
+## Capabilities
 
-| 目标 | 给智能体的指令 | 结果 |
+[![Three-step workflow: create, review against the repository, and optimize visuals](assets/readme/workflow.gif)](assets/readme/workflow.gif)
+
+[Static workflow diagram](assets/readme/workflow.svg)
+
+| Goal | Prompt | Result |
 | --- | --- | --- |
-| 创建 | `/readmex 快速写一份中文 README` | 在没有 README 的项目中写入初稿。 |
-| 审阅 | `/readmex 审阅 README，先给记分卡` | 对照仓库核查命令和主张，列出问题与修复顺序。 |
-| 美化 | `/readmex 美化 README，只制作流程图` | 只做所需素材；也可以明确要求整页优化。 |
-| 完整改写 | `/readmex 完整改写 README，执行全流程` | 按创建、审阅、优化执行；已有 README 时跳过创建。 |
+| Create | `/readmex Write a short English README` | Drafts a README for a project that does not have one. |
+| Review | `/readmex Review this README and give me a scorecard first` | Checks commands and claims against the repository and prioritizes fixes. |
+| Improve visuals | `/readmex Create only a workflow diagram for this README` | Produces just the requested asset; you can also ask for a full-page refresh. |
+| Rewrite | `/readmex Rewrite this README using the full workflow` | Runs creation, review, and visual optimization in order. Skips creation if a README already exists. |
 
-静态 SVG 是视觉优化的默认输出。只有明确同意，才调用生图工具或制作 GIF。
+Visual optimization defaults to static SVG. Image generation and GIF production each require explicit approval.
+
+<p align="right">(<a href="#top">back to top</a>)</p>
 
 <a name="getting-started"></a>
 
-## 快速开始
+## Getting Started
 
-### 前提条件
+### Prerequisites
 
-需要能加载 [Agent Skills](https://agentskills.io/) 的工具。
+Use a tool that supports [Agent Skills](https://agentskills.io/).
 
-- 扫描仓库和运行机械检查需要 Python 3。
-- 渲染架构图和流程图需要 Node.js 18+，无需运行 `npm install`。
-- GIF 是可选产物，另需 Pillow、ffmpeg，以及 `rsvg-convert` 或 macOS 的 `sips`。
+- Repository scanning and mechanical checks require Python 3.
+- Architecture and workflow diagrams require Node.js 18+; no `npm install` is needed.
+- Optional GIFs require Pillow, ffmpeg, and either `rsvg-convert` or macOS `sips`.
 
-### 安装
+### Installation
 
-在本仓库的 `skill` 分支根目录，将整个 [技能目录](skills/readmex/SKILL.md)复制到宿主的技能目录。以 Cursor 的用户级首次安装为例：
+From the root of this repository’s `skill` branch, copy the entire [skill directory](skills/readmex/SKILL.md) into your host’s skills directory. For a first-time user-level install in Cursor:
 
 ```bash
 mkdir -p "$HOME/.cursor/skills"
 cp -R skills/readmex "$HOME/.cursor/skills/"
 ```
 
-如果已安装，先确认宿主使用的实际目录，再替换整套技能，避免只更新入口而留下旧脚本。安装后回到**目标项目**，开始新对话。
+When upgrading, check which directory your host actually loads and replace the whole skill rather than updating just its entry file. Then open your **target project** and start a new chat.
+
+<p align="right">(<a href="#top">back to top</a>)</p>
 
 <a name="usage"></a>
 
-## 使用方法
+## Usage
 
-安装技能后，打开一个还没有 README 的项目，在支持技能的对话中发送：
+After installing the skill, open a project without a README and send this prompt in a skill-enabled chat:
 
 ```text
-/readmex 快速写一份中文 README
+/readmex Write a short English README
 ```
 
-预期结果：项目根目录出现 `README.md`，说明项目用途、前提条件和第一个可操作的用例。这条指令发给智能体，不是在终端运行。若宿主不提供斜杠命令，可用自然语言请它使用 `readmex` 技能。
+Expected result: a `README.md` in the project root that explains what the project does, what it requires, and how to try it. Send the prompt to your agent, not your terminal. If your host does not expose slash commands, ask the agent to use the `readmex` skill in plain language.
 
 > [!NOTE]
-> 如果项目已有 README，快速创建会转入审阅。单独审阅先交记分卡，等你确认后才改正文。
+> If a README already exists, quick creation switches to review. A standalone review returns a scorecard and waits for your approval before changing the text.
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+<a name="architecture-and-directory-structure"></a>
+
+## Architecture and Directory Structure
+
+<a name="architecture"></a>
+
+### Architecture
+
+readmex runs inside an Agent Skills host rather than as a standalone README generator. The host agent follows the [skill entry point](skills/readmex/SKILL.md) to select a workflow and write the result in the target repository.
+
+- **Workflows:** [Create](skills/readmex/pipelines/quick-create.md) drafts directly from repository files. [Review](skills/readmex/pipelines/review.md) pairs repository inventory and mechanical checks with an evidence-based scorecard. [Optimize](skills/readmex/pipelines/optimize.md) prepares visual assets.
+- **Helpers:** Python scripts scan the repository, check the README, and render optional GIFs. The [Node.js diagram entry point](skills/readmex/bin/render-diagram.mjs) dispatches JSON inputs to the architecture or workflow SVG renderer.
+- **Outputs:** The README and referenced assets belong to the target repository. Scan results, scorecards, and previews stay in its local `.readmex/` directory.
+
+<a name="directory-structure"></a>
+
+### Directory Structure
+
+Key paths in this repository:
+
+```text
+.
+├── README.md                  # Default English README
+├── README.zh-CN.md            # Simplified Chinese README
+├── assets/readme/             # README images and animations
+└── skills/readmex/
+    ├── SKILL.md               # Skill entry point and routing
+    ├── pipelines/             # Creation, review, and optimization instructions
+    ├── references/            # Writing and renderer guides
+    ├── scripts/               # Repository scanning, checks, and GIF rendering
+    ├── bin/render-diagram.mjs # Diagram CLI entry point
+    ├── renderers/             # Architecture, workflow, and shared renderers
+    ├── schemas/               # Diagram JSON schemas
+    └── examples/              # Example diagram inputs
+```
+
+<p align="right">(<a href="#top">back to top</a>)</p>
 
 <a name="documentation"></a>
 
-## 文档与反馈
+## Documentation and Feedback
 
-[技能说明](skills/readmex/SKILL.md) · [审阅标准](skills/readmex/references/review-scorecard.md) · [图表编写指南](skills/readmex/references/renderer-authoring.md)
+[Skill guide](skills/readmex/SKILL.md) · [Review rubric](skills/readmex/references/review-scorecard.md) · [Diagram authoring](skills/readmex/references/renderer-authoring.md)
+
+<p align="right">(<a href="#top">back to top</a>)</p>
 
 <a name="contributing"></a>
 
-## 参与贡献
+## Contributing
 
-欢迎从 [GitHub Issues](https://github.com/aibox22/readmeX/issues) 报告问题或提出改进建议。技能问题请注明 `skill` 分支、宿主、使用的提示和复现步骤。
+Report a problem or suggest an improvement in [GitHub Issues](https://github.com/aibox22/readmeX/issues). For skill issues, mention the `skill` branch, your host, the prompt you used, and steps to reproduce.
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
+<a name="star-history"></a>
+
+## Star History
+
+[![GitHub star history for readmeX](https://api.star-history.com/svg?repos=aibox22/readmeX&type=Date)](https://www.star-history.com/#aibox22/readmeX&Date)
+
+<p align="right">(<a href="#top">back to top</a>)</p>
 
 <a name="license"></a>
 
-## 许可
+## License
 
-[MIT 许可证](LICENSE.txt) · [第三方许可通知](skills/readmex/THIRD_PARTY_NOTICES)
+[MIT license](LICENSE.txt) · [Third-party notices](skills/readmex/THIRD_PARTY_NOTICES)
 
-<a name="acknowledgments"></a>
-
-## 致谢
-
-章节结构参考 [Best-README-Template](https://github.com/othneildrew/Best-README-Template)，页首布局参考 [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats)。实时徽章由 [Shields.io](https://shields.io/) 提供。
-
-## Star 曲线
-
-[![readmeX 的 GitHub Star 增长曲线](https://api.star-history.com/svg?repos=aibox22/readmeX&type=Date)](https://www.star-history.com/#aibox22/readmeX&Date)
+<p align="right">(<a href="#top">back to top</a>)</p>
