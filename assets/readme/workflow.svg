@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">readmex 的三条流水线</title>
+  <desc id="desc">同一个技能按顺序完成创建、审查和优化。创建写入 README.md，审查对照仓库核对，优化换成静态 SVG。已有 README 时跳过创建。</desc>
+  <rect id="frame" width="1200" height="420" rx="26" fill="#F4F8FC"/>
+  <text id="flow-label" x="64" y="72" fill="#1B6FD4" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="600">同一个技能，按这个顺序做完</text>
+  <g id="step-create">
+    <rect x="64" y="108" width="300" height="248" rx="18" fill="#FFFFFF" stroke="#0E4C8A" stroke-width="3"/>
+    <text x="92" y="176" fill="#1B6FD4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">01</text>
+    <text x="92" y="240" fill="#0C2340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="48" font-weight="700">创建</text>
+    <text x="92" y="296" fill="#0C2340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22">写入 README.md</text>
+  </g>
+  <g id="step-review">
+    <path d="M392 232h28" fill="none" stroke="#1B6FD4" stroke-width="3"/>
+    <path d="M412 222l12 10-12 10" fill="none" stroke="#1B6FD4" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="450" y="108" width="300" height="248" rx="18" fill="#FFFFFF" stroke="#0E4C8A" stroke-width="3"/>
+    <text x="478" y="176" fill="#1B6FD4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">02</text>
+    <g transform="translate(668 146)">
+      <circle cx="22" cy="22" r="16" fill="#F4F8FC" stroke="#1B6FD4" stroke-width="5"/>
+      <line x1="34" y1="34" x2="48" y2="48" stroke="#0E4C8A" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <text x="478" y="240" fill="#0C2340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="48" font-weight="700">审查</text>
+    <text x="478" y="296" fill="#0C2340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22">对照仓库核对</text>
+  </g>
+  <g id="step-optimize">
+    <path d="M778 232h28" fill="none" stroke="#1B6FD4" stroke-width="3"/>
+    <path d="M798 222l12 10-12 10" fill="none" stroke="#1B6FD4" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="836" y="108" width="300" height="248" rx="18" fill="#FFFFFF" stroke="#0E4C8A" stroke-width="3"/>
+    <text x="864" y="176" fill="#1B6FD4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">03</text>
+    <text x="864" y="240" fill="#0C2340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="48" font-weight="700">优化</text>
+    <text x="864" y="296" fill="#0C2340" font-family="PingFang SC, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22">换成静态 SVG</text>
+  </g>
+
+</svg>
