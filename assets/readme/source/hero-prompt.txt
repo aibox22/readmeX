@@ -1,0 +1,8 @@
+Use case: product-mockup
+Asset type: transparent cutout subject for a GitHub README hero
+Primary request: one pale-blue sheet with a folded corner, one cobalt-blue pen, and one deep-blue magnifying glass, grouped as a single kit. The lens shows magnified pale-blue paper and faint blank rules.
+Communication job: the page is the README, the pen is creation, and the lens is review. Optimization is named in the SVG, not drawn as a third object. All titles stay in the SVG.
+Color palette: paper #EAF3FB, metal #0E4C8A, pen and rim #1B6FD4. No gold, yellow, or green.
+Background requested: genuinely transparent
+ImageGen mode: built-in GenerateImage
+Result: the tool returned a JPEG with a baked checkerboard. Neutral edge pixels were removed. The transparent subject is source/hero-subject.png.

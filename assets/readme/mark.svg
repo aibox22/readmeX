@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">readmex</title>
+  <desc id="desc">A blue document and magnifier inside a circular mark.</desc>
+  <circle cx="60" cy="60" r="55" fill="#fff" stroke="#c8ddf8" stroke-width="6"/>
+  <path d="M60 5a55 55 0 1 1-48 82" fill="none" stroke="#377edb" stroke-width="6" stroke-linecap="round"/>
+  <path d="M33 30h25l13 13v43H33a5 5 0 0 1-5-5V35a5 5 0 0 1 5-5Z" fill="#d5e7fc" stroke="#1b6fd4" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M58 30v13h13M38 54h16m-16 10h11m-11 10h8" fill="none" stroke="#1b6fd4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="70" cy="68" r="15" fill="#fff" stroke="#164883" stroke-width="4"/>
+  <path d="m81 79 11 11" stroke="#164883" stroke-width="6" stroke-linecap="round"/>
+</svg>

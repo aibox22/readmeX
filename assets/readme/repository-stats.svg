@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="132" viewBox="0 0 400 132" role="img" aria-labelledby="title desc">
+  <title id="title">aibox22/readmeX repository stats</title>
+  <desc id="desc">GitHub snapshot from 2026-12-03: 665 stars and 25 forks.</desc>
+  <rect x="0.5" y="0.5" width="399" height="131" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+    <path d="M20 22h11a2 2 0 0 1 2 2v12H22a2 2 0 0 1-2-2zm2 10h11m-9 7v-5" fill="none" stroke="#1b6fd4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="35" fill="#0969da" font-size="18" font-weight="700">aibox22/readmeX</text>
+    <text x="20" y="66" fill="#24292f" font-size="15">Create, review, and improve READMEs</text>
+    <path d="m27 85 2.1 4.3 4.7.7-3.4 3.3.8 4.7-4.2-2.2-4.2 2.2.8-4.7-3.4-3.3 4.7-.7z" fill="none" stroke="#57606a" stroke-width="1.4" stroke-linejoin="round"/>
+    <text x="40" y="98" fill="#57606a" font-size="14">665 stars</text>
+    <path d="M121 89v2a4 4 0 0 0 4 4h4a4 4 0 0 0 4-4v-2m-6 6v5" fill="none" stroke="#57606a" stroke-width="1.4"/>
+    <circle cx="121" cy="87" r="2" fill="#57606a"/><circle cx="133" cy="87" r="2" fill="#57606a"/><circle cx="127" cy="101" r="2" fill="#57606a"/>
+    <text x="142" y="98" fill="#57606a" font-size="14">25 forks</text>
+    <text x="380" y="98" text-anchor="end" fill="#57606a" font-size="13">2026-12-03</text>
+  </g>
+</svg>
