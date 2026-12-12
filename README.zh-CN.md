@@ -90,14 +90,13 @@ readmex 是一个用于创建、审阅和美化 README 的 Agent Skill。它让�
 
 ### 安装
 
-在本仓库的 `main` 分支根目录，将整个 [技能目录](skills/readmex/SKILL.md)复制到宿主的技能目录。以 Cursor 的用户级首次安装为例：
+把下面这行发给能执行终端命令的编程智能体，或在你想使用 readmex 的项目目录中自行运行：
 
 ```bash
-mkdir -p "$HOME/.cursor/skills"
-cp -R skills/readmex "$HOME/.cursor/skills/"
+npx skills add aibox22/readmeX --skill readmex
 ```
 
-如果已安装，先确认宿主使用的实际目录，再替换整套技能，避免只更新入口而留下旧脚本。安装后回到**目标项目**，开始新对话。
+如有提示，选择你的宿主（例如 Cursor、Claude Code 或 Codex），并选择项目级安装。此安装器需要 Node.js 22.20+ 和 `npx`，无需克隆本仓库或手动复制文件。安装后，在目标项目中开启新对话。
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 

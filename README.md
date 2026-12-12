@@ -90,14 +90,13 @@ Use a tool that supports [Agent Skills](https://agentskills.io/).
 
 ### Installation
 
-From the root of this repository’s `main` branch, copy the entire [skill directory](skills/readmex/SKILL.md) into your host’s skills directory. For a first-time user-level install in Cursor:
+Paste this line into a coding agent that can run terminal commands, or run it yourself from the project where you want to use readmex:
 
 ```bash
-mkdir -p "$HOME/.cursor/skills"
-cp -R skills/readmex "$HOME/.cursor/skills/"
+npx skills add aibox22/readmeX --skill readmex
 ```
 
-When upgrading, check which directory your host actually loads and replace the whole skill rather than updating just its entry file. Then open your **target project** and start a new chat.
+Select your host (for example, Cursor, Claude Code, or Codex) and choose project scope if prompted. This installer requires Node.js 22.20+ and `npx`; you do not need to clone this repository or copy files manually. After installation, start a new chat in the target project.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
