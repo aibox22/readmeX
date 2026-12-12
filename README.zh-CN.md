@@ -41,7 +41,9 @@
 
 readmex 是一个用于创建、审阅和美化 README 的 Agent Skill。它让智能体先读仓库，再写出有据可查的项目说明；审阅已有 README 时，会先给出记分卡，而不是直接覆盖正文。
 
-**维护中。** 当前 `skill` 分支提供的是 Agent Skill，不是独立的 README 生成 CLI。
+**维护中。** 当前 `main` 分支提供的是 Agent Skill，不是独立的 README 生成 CLI。
+
+本仓库与 `readmex.com` 由不同团队维护。[PyPI 上的包](https://pypi.org/project/readmex/0.3.0/)是旧版 Python CLI，不再发布新版本。当前的 Agent Skill 请从 [GitHub Releases](https://github.com/aibox22/readmeX/releases) 获取。
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -88,7 +90,7 @@ readmex 是一个用于创建、审阅和美化 README 的 Agent Skill。它让�
 
 ### 安装
 
-在本仓库的 `skill` 分支根目录，将整个 [技能目录](skills/readmex/SKILL.md)复制到宿主的技能目录。以 Cursor 的用户级首次安装为例：
+在本仓库的 `main` 分支根目录，将整个 [技能目录](skills/readmex/SKILL.md)复制到宿主的技能目录。以 Cursor 的用户级首次安装为例：
 
 ```bash
 mkdir -p "$HOME/.cursor/skills"
@@ -166,7 +168,7 @@ readmex 运行在支持 Agent Skills 的宿主中，不是独立的 README 生�
 
 ## 参与贡献
 
-欢迎从 [GitHub Issues](https://github.com/aibox22/readmeX/issues) 报告问题或提出改进建议。技能问题请注明 `skill` 分支、宿主、使用的提示和复现步骤。
+欢迎从 [GitHub Issues](https://github.com/aibox22/readmeX/issues) 报告问题或提出改进建议。技能问题请注明技能版本或提交号、宿主、使用的提示和复现步骤。
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
